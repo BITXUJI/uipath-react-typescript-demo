@@ -126,7 +126,7 @@ button:disabled {
 }
 
 .primary-action {
-  color: #ffffff;
+  color: #fff;
   background: var(--accent);
 }
 

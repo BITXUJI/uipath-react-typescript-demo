@@ -41,6 +41,20 @@ npm run dev
 
 The Vite plugin from `@uipath/coded-apps-dev` reads `uipath.json` and injects the local SDK meta tags during development.
 
+## Static Checks
+
+Run the full local quality gate:
+
+```bash
+npm run lint
+```
+
+This runs:
+
+- `npm run lint:js` for TypeScript, React, hooks, refresh, and JSX accessibility rules.
+- `npm run lint:css` for tracked CSS files with Stylelint.
+- `npm run lint:unused` for unused files, exports, dependencies, and scripts with Knip.
+
 ## Build and Package
 
 ```bash
@@ -59,6 +73,7 @@ npm run codedapp:deploy
 ## Project Layout
 
 - `src/App.tsx` contains the starter UI and SDK initialization flow.
+- `eslint.config.js`, `stylelint.config.js`, and `knip.json` define the local static analysis rules.
 - `vite.config.ts` enables relative asset paths and the UiPath Coded Apps plugin.
 - `uipath.json` stores local OAuth and tenant configuration placeholders.
 
